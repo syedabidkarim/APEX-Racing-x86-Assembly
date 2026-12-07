@@ -12,6 +12,17 @@ APEX Racing is a console-based arcade racing game developed entirely in **32-bit
 
 The project implements custom graphics rendering, computer-controlled opponents, collision detection, power-ups, asynchronous audio and persistent score storage without relying on an external game engine or image-based sprites.
 
+## Gameplay Screenshots
+
+| Level 1 — Grassland | Level 2 — Desert |
+| :---: | :---: |
+| ![Level 1](screenshots/level-1.png) | ![Level 2](screenshots/level-2.png) |
+
+| Main Menu | Race Results |
+| :---: | :---: |
+| ![Main Menu](screenshots/main-menu.png) | ![Results](screenshots/race-results.png) |
+
+
 ## Core Features
 
 - Five racing cars with independent movement and speeds
