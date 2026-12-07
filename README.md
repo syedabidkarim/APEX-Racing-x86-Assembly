@@ -12,6 +12,12 @@ APEX Racing is a console-based arcade racing game developed entirely in **32-bit
 
 The project implements custom graphics rendering, computer-controlled opponents, collision detection, power-ups, asynchronous audio and persistent score storage without relying on an external game engine or image-based sprites.
 
+## Gameplay Demonstration
+
+[![Watch Gameplay](https://img.shields.io/badge/Watch_Gameplay-LinkedIn-0077B5?style=for-the-badge&logo=linkedin)](https://lnkd.in/p/djyFGddn)
+
+Watch the actual gameplay of APEX Racing, showcasing its custom Assembly-based rendering system, racing mechanics, power-ups, and asynchronous sound effects.
+
 ## Gameplay Screenshots
 
 | Level 1 — Grassland | Level 2 — Desert |
